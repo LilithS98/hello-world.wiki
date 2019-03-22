@@ -1,4 +1,4 @@
-* **[Home]**(https://github.com/McGill-ECSE321-Winter2019/ecse321-group-project-13-1/wiki)
+* [Home](https://github.com/McGill-ECSE321-Winter2019/ecse321-group-project-13-1/wiki)
 * **Project Information:**
   * [Application Deployment Information](https://github.com/McGill-ECSE321-Winter2019/ecse321-group-project-13-1/wiki/Application-Deployment-Information)
   * [Heroku URL](https://github.com/McGill-ECSE321-Winter2019/ecse321-group-project-13-1/wiki/Heroku-URL)
